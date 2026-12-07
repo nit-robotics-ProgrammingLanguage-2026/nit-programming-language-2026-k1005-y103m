@@ -17,6 +17,7 @@ int main(void)
         scanf("%d %d %d", &(p + i)->id, &(p + i)->price, &(p + i)->qty);
     }
  
+    
     int total = 0;
     int max_val = p->price * p->qty;
     int max_id = p->id;
@@ -33,6 +34,7 @@ int main(void)
         }
     }
  
+    
     printf("total=%d max_id=%d\n", total, max_id);
     return 0;
 }
